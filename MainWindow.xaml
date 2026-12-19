@@ -1,0 +1,31 @@
+<Window x:Class="KubuniusXmpEditor.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="kubuniu's DDR4/DDR5 XMP Editor"
+        Width="400" MinWidth="380" SizeToContent="Height"
+        WindowStartupLocation="CenterScreen" AllowDrop="True" ResizeMode="CanMinimize"
+        UseLayoutRounding="True" TextOptions.TextFormattingMode="Display">
+    <DockPanel>
+        <Menu DockPanel.Dock="Top">
+            <MenuItem Header="_File">
+                <MenuItem Header="_Open..." InputGestureText="Ctrl+O" Click="Open_Click"/>
+                <MenuItem x:Name="SaveItem" Header="_Save" InputGestureText="Ctrl+S" Click="Save_Click"/>
+                <MenuItem x:Name="SaveAsItem" Header="Save _As..." InputGestureText="Ctrl+Shift+S" Click="SaveAs_Click"/>
+                <Separator/>
+                <MenuItem Header="E_xit" Click="Exit_Click"/>
+            </MenuItem>
+        </Menu>
+
+        <WrapPanel x:Name="ProfileChecks" DockPanel.Dock="Top" Margin="4,5,4,0"/>
+
+        <DockPanel DockPanel.Dock="Top" Margin="4,8,4,4">
+            <TextBlock Text="SPD file:" VerticalAlignment="Center" Margin="0,0,4,0"/>
+            <TextBox x:Name="FileBox" IsReadOnly="True" Focusable="False" Cursor="Hand"
+                     ToolTip="Click to open an SPD file (or drop a .bin file on the window)"
+                     PreviewMouseLeftButtonUp="FileBox_Click"
+                     HorizontalAlignment="Left" MinWidth="190"/>
+        </DockPanel>
+
+        <TabControl x:Name="Tabs" Margin="4,0,4,4" Padding="2"/>
+    </DockPanel>
+</Window>

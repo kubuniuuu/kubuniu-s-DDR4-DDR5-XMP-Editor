@@ -1,0 +1,9 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- Light = the classic Windows look; only the colours the program sets itself live here. -->
+    <SolidColorBrush x:Key="Theme.WindowBg" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="Theme.Text" Color="#000000"/>
+    <SolidColorBrush x:Key="Theme.GrayText" Color="#6D6D6D"/>
+    <SolidColorBrush x:Key="Theme.Ok" Color="#228B22"/>
+    <SolidColorBrush x:Key="Theme.Bad" Color="#B22222"/>
+</ResourceDictionary>
